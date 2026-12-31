@@ -83,16 +83,20 @@ Built on top of FUSER, **FUSER-DF** further introduces an **SE(3)<sup>N</sup> di
 <tr>
 <td align="center" width="33.33%">
 <img src="assets/indoor_30.gif" width="100%">
+ Indoor w/ 30 frames 
 </td>
 <td align="center" width="33.33%">
 <img src="assets/indoor_200.gif" width="100%">
+ Indoor w/ 200 frames 
 </td>
 <td align="center" width="33.33%">
 <img src="assets/outdoor_200.gif" width="100%">
+ Outdoor w/ 200 frames (latest model)
 </td>
 </tr>
 </table>
 </div>
+
 
 ## 🚀 Quick Start
 
